@@ -1,0 +1,1 @@
+Welcome to the Chaotic Much God Simulator wiki!
